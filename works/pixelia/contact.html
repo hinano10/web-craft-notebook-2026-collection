@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>CONTACT｜RETRO LOUNGE PIXELIA</title>
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/pages.css">
+</head>
+<body data-page="contact">
+<div class="px-loader" id="pxLoader" aria-hidden="true">
+  <div class="px-loader__inner">
+    <p class="px-loader__title">PIXELIA</p>
+    <div class="px-loader__dots" role="presentation">
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <p class="px-loader__status" id="pxLoaderStatus">LOADING 0%</p>
+  </div>
+</div>
+
+<div data-site-header></div>
+
+<main>
+  <header class="page-head" data-screen-label="Contact Head">
+    <div class="wrap">
+      <p class="crumbs"><a href="index.html">TOP</a><span>▶</span>CONTACT</p>
+      <h1 class="page-head__en">CONTACT</h1>
+      <p class="page-head__jp">予約・お問い合わせ</p>
+    </div>
+  </header>
+
+  <section class="section" style="padding-top:0" data-screen-label="Contact Form">
+    <div class="wrap contact-grid">
+      <aside class="contact-side">
+        <div class="win win--plain">
+          <span class="win__title">GUIDE</span>
+          <p style="margin:0 0 16px">お席のご予約、貸切のご相談、その他ご質問はこちらのフォームから受け付けています。</p>
+          <ul class="notes" style="margin:0">
+            <li>2営業日以内に、スタッフよりメールでご返信します。</li>
+            <li>ご予約は、返信メールが届いた時点で確定となります。</li>
+            <li>当日のご予約はお電話にてお願いします。</li>
+          </ul>
+        </div>
+        <div class="win win--plain">
+          <span class="win__title">TEL</span>
+          <p class="tel" data-store="tel"></p>
+          <p style="margin:0;font-size:13.5px;color:var(--ivory-dim)" data-store="hours"></p>
+          <p style="margin:0;font-size:13.5px;color:var(--ivory-dim)">定休日：<span data-store="holiday"></span></p>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:14px">
+          <a class="textlink" href="system.html">料金・ご利用の流れ</a>
+          <a class="textlink" href="access.html">店舗情報・アクセス</a>
+          <a class="textlink" href="index.html">トップページへ戻る</a>
+        </div>
+      </aside>
+
+      <div class="win" id="form-win">
+        <span class="win__title" id="form-title">ENTRY FORM</span>
+
+        <form id="contact-form" novalidate>
+          <div class="form-alert" id="form-alert" role="alert">入力内容に不備があります。赤く表示された項目をご確認ください。</div>
+
+          <div class="form-row" data-field="name">
+            <label class="label" for="f-name">お名前 <span class="req">必須</span></label>
+            <input class="input" id="f-name" name="name" type="text" autocomplete="name" placeholder="例）山田 花子">
+            <p class="err">お名前を入力してください。</p>
+          </div>
+
+          <div class="form-row" data-field="email">
+            <label class="label" for="f-email">メールアドレス <span class="req">必須</span></label>
+            <input class="input" id="f-email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="例）info@example.com">
+            <p class="err">メールアドレスを正しい形式で入力してください。</p>
+          </div>
+
+          <div class="form-row" data-field="type">
+            <span class="label" id="l-type">お問い合わせ種別 <span class="req">必須</span></span>
+            <div class="radio-group" role="radiogroup" aria-labelledby="l-type">
+              <label class="radio"><input type="radio" name="type" value="席のご予約" checked><span>席のご予約</span></label>
+              <label class="radio"><input type="radio" name="type" value="貸切のご相談"><span>貸切のご相談</span></label>
+              <label class="radio"><input type="radio" name="type" value="その他のお問い合わせ"><span>その他</span></label>
+            </div>
+            <p class="err">お問い合わせ種別を選択してください。</p>
+          </div>
+
+          <fieldset class="reserve-fields" id="reserve-fields">
+            <legend>RESERVATION ／ ご予約内容</legend>
+            <div class="form-row form-row--2">
+              <div data-field="date">
+                <label class="label" for="f-date">希望日 <span class="req">必須</span></label>
+                <input class="input" id="f-date" name="date" type="date">
+                <p class="err" data-msg>希望日を選択してください。</p>
+              </div>
+              <div data-field="time">
+                <label class="label" for="f-time">希望時間 <span class="req">必須</span></label>
+                <select class="select" id="f-time" name="time">
+                  <option value="">選択してください</option>
+                </select>
+                <p class="err">希望時間を選択してください。</p>
+              </div>
+            </div>
+            <div class="form-row" data-field="people">
+              <label class="label" for="f-people">人数 <span class="req">必須</span> <small>15名様以上は「貸切のご相談」をお選びください</small></label>
+              <select class="select" id="f-people" name="people" style="max-width:240px">
+                <option value="">選択してください</option>
+              </select>
+              <p class="err">人数を選択してください。</p>
+            </div>
+          </fieldset>
+
+          <div class="form-row" data-field="message">
+            <label class="label" for="f-message">メッセージ <span class="opt" id="msg-flag">任意</span></label>
+            <textarea class="textarea" id="f-message" name="message" maxlength="800" placeholder="ご希望のお席や遊びたいゲーム、ご質問などがあればご記入ください。"></textarea>
+            <div style="display:flex;justify-content:space-between;gap:12px">
+              <p class="err" style="margin:0">お問い合わせ内容を入力してください。</p>
+              <span class="counter" style="margin-left:auto"><span id="msg-count">0</span> / 800</span>
+            </div>
+          </div>
+          
+          <div class="form-row" data-field="agree">
+            <label class="check"><input type="checkbox" id="f-agree" name="agree"><span>入力した個人情報を、お問い合わせへの回答の目的でのみ利用することに同意します。</span></label>
+            <p class="err">ご同意のうえ送信してください。</p>
+          </div>
+
+          <div class="form-foot">
+            <a class="textlink" href="index.html">トップへ戻る</a>
+            <button class="btn btn--primary" type="submit" id="submit-btn">送信する <span class="arrow">→</span></button>
+            <p class="form-note">※ポートフォリオ用のデモページのため、実際のお問い合わせ受付やメール送信は行われません。</p>
+          </div>
+        </form>
+
+        <div class="done" id="done" hidden tabindex="-1">
+          <p class="sec-head__no" style="margin:0 0 12px">MESSAGE SENT</p>
+          <h2 class="done__title">送信が完了しました</h2>
+          <p style="margin:12px 0 0">お問い合わせありがとうございます。内容を確認のうえ、2営業日以内にご入力のメールアドレス宛てにご連絡します。ご予約は、こちらからの返信をもって確定となりますので、今しばらくお待ちください。</p>
+          <dl id="done-list"></dl>
+          <div class="btn-row">
+            <a class="btn btn--primary" href="index.html">トップページへ <span class="arrow">→</span></a>
+            <a class="btn" href="menu.html">メニューを見る <span class="arrow">→</span></a>
+            <button class="btn" type="button" id="again">別の内容を送る</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta" style="padding-top:0" data-screen-label="Contact Nav">
+    <div class="wrap">
+      <nav class="nextnav" aria-label="他のページ">
+        <a href="concept.html"><b>CONCEPT</b><span>お店について</span></a>
+        <a href="menu.html"><b>MENU</b><span>メニュー</span></a>
+        <a href="system.html"><b>SYSTEM</b><span>料金・ご利用の流れ</span></a>
+        <a href="access.html"><b>ACCESS</b><span>店舗情報・アクセス</span></a>
+      </nav>
+    </div>
+  </section>
+</main>
+
+<div data-site-footer></div>
+<script src="assets/site.js"></script>
+<script>
+(function(){
+  const form = document.getElementById('contact-form');
+  const $ = (s) => form.querySelector(s);
+  const reserve = document.getElementById('reserve-fields');
+  const msgFlag = document.getElementById('msg-flag');
+
+  const time = $('#f-time');
+  for (let h = 13; h <= 22; h++) for (const m of ['00','30']) {
+    const v = `${h}:${m}`; time.insertAdjacentHTML('beforeend', `<option value="${v}">${v}</option>`);
+  }
+  const people = $('#f-people');
+  for (let n = 1; n <= 14; n++) people.insertAdjacentHTML('beforeend', `<option value="${n}名">${n}名</option>`);
+  people.insertAdjacentHTML('beforeend', `<option value="15名以上">15名以上</option>`);
+
+  const pad = n => String(n).padStart(2,'0');
+  const d = new Date(); const today = `${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+  $('#f-date').min = today;
+
+  const type = () => form.querySelector('input[name="type"]:checked')?.value || '';
+  const needsDate = () => type() !== 'その他のお問い合わせ';
+  const needsMsg = () => type() !== '席のご予約';
+
+  function syncType(){
+    const on = needsDate();
+    reserve.disabled = !on;
+    reserve.style.display = on ? '' : 'none';
+    msgFlag.textContent = needsMsg() ? '必須' : '任意';
+    msgFlag.className = needsMsg() ? 'req' : 'opt';
+    ['date','time','people'].forEach(k => setInvalid(k, false));
+  }
+  form.querySelectorAll('input[name="type"]').forEach(r => r.addEventListener('change', syncType));
+
+  const rules = {
+    name:   () => $('#f-name').value.trim().length > 0,
+    email:  () => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test($('#f-email').value.trim()),
+    type:   () => !!type(),
+    date:   () => !needsDate() || ($('#f-date').value && $('#f-date').value >= today),
+    time:   () => !needsDate() || !!time.value,
+    people: () => !needsDate() || !!people.value,
+    message:() => !needsMsg() || $('#f-message').value.trim().length > 0,
+    agree:  () => $('#f-agree').checked
+  };
+  function setInvalid(k, bad){
+    const row = form.querySelector(`[data-field="${k}"]`);
+    if (!row) return;
+    row.classList.toggle('is-invalid', bad);
+    const ctrl = row.querySelector('input,select,textarea');
+    if (ctrl) ctrl.setAttribute('aria-invalid', bad);
+  }
+  function check(k){ const ok = rules[k](); setInvalid(k, !ok); return ok; }
+
+  $('#f-date').addEventListener('change', () => {
+    const msg = form.querySelector('[data-field="date"] [data-msg]');
+    msg.textContent = $('#f-date').value && $('#f-date').value < today ? '本日以降の日付を選択してください。' : '希望日を選択してください。';
+  });
+
+  Object.keys(rules).forEach(k => {
+    const row = form.querySelector(`[data-field="${k}"]`);
+    if (!row) return;
+    row.querySelectorAll('input,select,textarea').forEach(el => {
+      el.addEventListener('blur', () => { if (el.value || row.classList.contains('is-invalid')) check(k); });
+      el.addEventListener('input', () => { if (row.classList.contains('is-invalid')) check(k); });
+      el.addEventListener('change', () => { if (row.classList.contains('is-invalid')) check(k); });
+    });
+  });
+
+  const msg = $('#f-message');
+  msg.addEventListener('input', () => document.getElementById('msg-count').textContent = msg.value.length);
+
+  const alertBox = document.getElementById('form-alert');
+  const done = document.getElementById('done');
+  const title = document.getElementById('form-title');
+  const btn = document.getElementById('submit-btn');
+
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const results = Object.keys(rules).map(k => [k, check(k)]);
+    const firstBad = results.find(([,ok]) => !ok);
+    if (firstBad) {
+      alertBox.classList.add('show');
+      const el = form.querySelector(`[data-field="${firstBad[0]}"] input, [data-field="${firstBad[0]}"] select, [data-field="${firstBad[0]}"] textarea`);
+      const h = document.querySelector('.site-header').offsetHeight;
+      window.scrollTo({ top: form.getBoundingClientRect().top + scrollY - h - 40, behavior: 'smooth' });
+      setTimeout(() => el && el.focus({ preventScroll: true }), 400);
+      return;
+    }
+    alertBox.classList.remove('show');
+    btn.disabled = true; btn.innerHTML = '送信中…';
+
+    setTimeout(() => {
+      const fd = new FormData(form);
+      const rows = [['お名前', fd.get('name')], ['メール', fd.get('email')], ['種別', fd.get('type')]];
+      if (needsDate()) {
+        const [y,mo,da] = fd.get('date').split('-');
+        rows.push(['希望日時', `${y}年${+mo}月${+da}日 ${fd.get('time')}`], ['人数', fd.get('people')]);
+      }
+      if (fd.get('message')) rows.push(['メッセージ', fd.get('message')]);
+      const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+      document.getElementById('done-list').innerHTML = rows.map(([k,v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join('');
+      form.hidden = true; done.hidden = false; title.textContent = 'COMPLETE';
+      document.getElementById('form-win').classList.add('win--mint');
+      const h = document.querySelector('.site-header').offsetHeight;
+      window.scrollTo({ top: document.getElementById('form-win').getBoundingClientRect().top + scrollY - h - 40, behavior: 'smooth' });
+      done.focus({ preventScroll: true });
+    }, 700);
+  });
+
+  document.getElementById('again').addEventListener('click', () => {
+    form.reset(); syncType(); document.getElementById('msg-count').textContent = '0';
+    btn.disabled = false; btn.innerHTML = '送信する <span class="arrow">→</span>';
+    form.hidden = false; done.hidden = true; title.textContent = 'ENTRY FORM';
+    document.getElementById('form-win').classList.remove('win--mint');
+  });
+
+  const q = new URLSearchParams(location.search).get('type');
+  if (q === 'party') form.querySelector('input[value="貸切のご相談"]').checked = true;
+  if (q === 'other') form.querySelector('input[value="その他のお問い合わせ"]').checked = true;
+  syncType();
+})();
+</script>
+</body>
+</html>

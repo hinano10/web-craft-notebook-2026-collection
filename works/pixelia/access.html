@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>ACCESS｜RETRO LOUNGE PIXELIA</title>
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/pages.css">
+</head>
+<body data-page="access">
+<div class="px-loader" id="pxLoader" aria-hidden="true">
+  <div class="px-loader__inner">
+    <p class="px-loader__title">PIXELIA</p>
+    <div class="px-loader__dots" role="presentation">
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <p class="px-loader__status" id="pxLoaderStatus">LOADING 0%</p>
+  </div>
+</div>
+
+<div data-site-header></div>
+
+<main>
+  <header class="page-head" data-screen-label="Access Head">
+    <div class="wrap">
+      <p class="crumbs"><a href="index.html">TOP</a><span>▶</span>ACCESS</p>
+      <h1 class="page-head__en">ACCESS</h1>
+      <p class="page-head__jp">店舗情報・アクセス</p>
+    </div>
+  </header>
+
+  <section class="section" style="padding-top:0" data-screen-label="Access Info">
+    <div class="wrap access-grid">
+      <div class="win reveal">
+        <span class="win__title">SHOP INFO</span>
+        <dl class="stat-list">
+          <div><dt>SHOP NAME</dt><dd>RETRO LOUNGE PIXELIA<span class="note">レトロラウンジ ピクセリア</span></dd></div>
+          <div><dt>ADDRESS</dt><dd>〒000-0000<br><span data-store="address"></span></dd></div>
+          <div><dt>ACCESS</dt><dd><span data-store="station"></span><span class="note">〇〇線「〇〇駅」より徒歩8分</span></dd></div>
+          <div><dt>HOURS</dt><dd>平日 17:00–24:00<br>土日祝 13:00–24:00<span class="note">フード L.O. 23:00 ／ ドリンク L.O. 23:30</span></dd></div>
+          <div><dt>CLOSED</dt><dd data-store="holiday"></dd></div>
+          <div><dt>TEL</dt><dd><span class="mono" data-store="tel"></span><span class="note">営業時間内にお電話ください</span></dd></div>
+          <div><dt>PAYMENT</dt><dd>現金・クレジットカード・各種電子マネー</dd></div>
+          <div><dt>SMOKING</dt><dd>全席禁煙</dd></div>
+        </dl>
+      </div>
+      <div style="display:grid;gap:40px">
+        <div class="reveal">
+          <div class="ph map ph--photo">
+            <img src="assets/images/map.png" alt="RETRO LOUNGE PIXELIA 周辺アクセスマップ">
+          </div>
+        </div>
+        <div class="win win--plain reveal">
+          <span class="win__title">ROUTE</span>
+          <ol class="route">
+            <li>〇〇駅 東口の改札を出て、右手の大通りへ進みます。</li>
+            <li>2つ目の信号を左に曲がり、商店街を直進します。</li>
+            <li>コンビニの向かい、ピクセルビルの3階です。1階入口の看板が目印です。</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" data-screen-label="Access Seats">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <p class="sec-head__no">SEATS</p>
+          <h2 class="sec-head__en">SEATS</h2>
+          <p class="sec-head__jp">お席のご案内（全30席）</p>
+        </div>
+      </div>
+      <div class="seats reveal">
+        <div class="seat"><div class="seat__name">COUNTER</div><div class="seat__num">8<small>席</small></div><p>おひとり様向け。レトロゲーム機を備えた席もあります。</p></div>
+        <div class="seat"><div class="seat__name">TABLE</div><div class="seat__num">16<small>席</small></div><p>2〜6名様向け。ボードゲームを広げやすい広めのテーブルです。</p></div>
+        <div class="seat"><div class="seat__name">SOFA</div><div class="seat__num">6<small>席</small></div><p>ゆったり座れるソファ席。テレビゲームの協力プレイにも。</p></div>
+      </div>
+      <ul class="notes">
+        <li>15名様以上での貸切も承っています。詳しくはお問い合わせください。</li>
+        <li>店舗はビルの3階です。エレベーターをご利用いただけます。</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="cta" data-screen-label="Access CTA">
+    <div class="wrap">
+      <div class="win win--mint reveal">
+        <span class="win__title">CONTACT</span>
+        <div>
+          <p class="cta__en">RESERVE / CONTACT</p>
+          <p>お席のご予約やご質問は、フォームまたはお電話（<span class="mono" data-store="tel"></span>）で受け付けています。</p>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn--primary" href="contact.html">予約・お問い合わせ <span class="arrow">→</span></a>
+        </div>
+      </div>
+      <nav class="nextnav reveal" style="margin-top:48px" aria-label="他のページ">
+        <a href="concept.html"><b>CONCEPT</b><span>お店について</span></a>
+        <a href="menu.html"><b>MENU</b><span>メニュー</span></a>
+        <a href="system.html"><b>SYSTEM</b><span>料金・ご利用の流れ</span></a>
+        <a href="access.html" aria-current="page"><b>ACCESS</b><span>店舗情報・アクセス</span></a>
+        <a href="index.html"><b>TOP</b><span>トップへ戻る</span></a>
+      </nav>
+    </div>
+  </section>
+</main>
+
+<div data-site-footer></div>
+<script src="assets/site.js"></script>
+</body>
+</html>

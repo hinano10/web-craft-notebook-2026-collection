@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Komorebi Dog Café｜こもれびドッグカフェ</title>
+<meta name="description" content="木漏れ日のようにやわらかく穏やかな時間が流れる犬カフェ。お散歩の合間に、犬も人も心地よく。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700&family=Jost:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader__inner">
+    <p class="loader__en">Komorebi Dog Café</p>
+    <p class="loader__ja">こもれびドッグカフェ</p>
+    <span class="loader__bar"><span></span></span>
+  </div>
+</div>
+
+<header class="header">
+  <div class="header__inner">
+    <a href="#top" class="logo" aria-label="Komorebi Dog Café トップへ">
+      <span class="logo__text">
+        <span class="logo__en">Komorebi Dog Café</span>
+        <span class="logo__ja">こもれびドッグカフェ</span>
+      </span>
+    </a>
+    <nav class="nav" id="nav" aria-label="メインナビゲーション">
+      <ul>
+        <li><a href="#concept"><span class="en">Concept</span><span class="ja">コンセプト</span></a></li>
+        <li><a href="#dogs"><span class="en">Dogs</span><span class="ja">看板犬</span></a></li>
+        <li><a href="#menu"><span class="en">Menu &amp; Guide</span><span class="ja">メニュー・ご利用案内</span></a></li>
+        <li><a href="#access"><span class="en">Access</span><span class="ja">アクセス</span></a></li>
+      </ul>
+      <a href="reserve.html" class="btn btn--small nav__cta">ご予約</a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="メニューを開く" aria-expanded="false" aria-controls="nav">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" data-screen-label="01 Hero">
+  <div class="hero__inner">
+    <div class="hero__copy">
+      <p class="eyebrow"><span class="dot"></span>Dog Café &amp; Rest Stop</p>
+      <h1 class="hero__title">
+        <span>木漏れ日の下で、</span>
+        <span>ちょっとひと休み。</span>
+      </h1>
+      <p class="hero__lead">
+        お散歩の途中に、ふらっと立ち寄れる場所。<br>
+        やわらかな光と木のぬくもりのなかで、<br class="pc">
+        犬も人も、自分のペースで過ごせるカフェです。
+      </p>
+      <div class="hero__actions">
+        <a href="#concept" class="btn">はじめての方へ</a>
+        <a href="#dogs" class="link-arrow">看板犬に会う</a>
+      </div>
+    </div>
+
+    <div class="hero__visual">
+      <div class="ph ph--hero">
+        <img src="images/hero-dog.png" alt="窓辺の席でくつろぐ柴犬と、差し込む木漏れ日">
+      </div>
+      <div class="ph ph--hero-sub">
+        <img src="images/hero-sub.png" alt="温かいカフェラテと手作り焼き菓子">
+      </div>
+      <div class="hero__badge">
+        <span class="hero__badge-num">10:00</span>
+        <span class="hero__badge-txt">今日も開いています</span>
+      </div>
+    </div>
+  </div>
+
+  <a href="#concept" class="scroll" aria-label="下へスクロール">
+    <span class="scroll__txt">Scroll</span>
+    <span class="scroll__line"></span>
+  </a>
+</section>
+
+<section class="section concept" id="concept" data-screen-label="02 Concept">
+  <div class="container">
+    <header class="sec-head reveal">
+      <p class="sec-head__en">Concept</p>
+      <h2 class="sec-head__ja">ゆっくり、ほどよく、<br class="sp">いつもの午後に。</h2>
+    </header>
+
+    <div class="concept__intro reveal">
+      <div class="ph ph--concept">
+        <img src="images/concept.png" alt="木の床と大きな窓のある店内">
+      </div>
+      <div class="concept__text">
+        <p>
+          こもれびドッグカフェは、住宅街の小さな並木道にある犬カフェです。
+          にぎやかに遊ぶよりも、となりで一緒にのんびりする。
+          そんな時間を大切にしています。
+        </p>
+        <p>
+          看板犬たちに会いに来るのも、愛犬とお散歩の休憩に寄るのも、どちらも歓迎です。
+          木漏れ日のように、ちょうどいい距離感でお迎えします。
+        </p>
+      </div>
+    </div>
+
+    <ul class="points">
+      <li class="point reveal">
+        <span class="point__num">01</span>
+        <h3 class="point__title">やわらかな光の店内</h3>
+        <p class="point__text">南向きの大きな窓から入る自然光と、無垢材の床。照明は少しだけ落として、犬も目を休められる明るさにしています。</p>
+      </li>
+      <li class="point reveal">
+        <span class="point__num">02</span>
+        <h3 class="point__title">犬にやさしい空間</h3>
+        <p class="point__text">すべりにくい床材、角のない家具、静かに休めるお昼寝コーナー。席の間隔を広くとり、犬同士が近づきすぎない配置にしています。</p>
+      </li>
+      <li class="point reveal">
+        <span class="point__num">03</span>
+        <h3 class="point__title">無理をさせない時間</h3>
+        <p class="point__text">看板犬は1日4時間まで、こまめな休憩つきで接客しています。犬が疲れたら、その日はおやすみ。それも、このお店のルールです。</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="section dogs" id="dogs" data-screen-label="03 Dogs">
+  <div class="container">
+    <header class="sec-head reveal">
+      <p class="sec-head__en">Our Dogs</p>
+      <h2 class="sec-head__ja">看板犬のご紹介</h2>
+      <p class="sec-head__lead">性格も好きなこともそれぞれ違う、4匹のスタッフ犬です。<br class="pc">その日の気分で、そっと寄ってきてくれるかもしれません。</p>
+    </header>
+
+    <ul class="dog-list">
+      <li class="dog reveal">
+        <div class="ph ph--dog">
+          <img src="images/dog-mugi.png" alt="看板犬のむぎ（柴犬）">
+        </div>
+        <div class="dog__body">
+          <div class="dog__head">
+            <h3 class="dog__name">むぎ<span>Mugi</span></h3>
+            <span class="dog__role">店長</span>
+          </div>
+          <dl class="dog__meta">
+            <div><dt>犬種</dt><dd>柴犬・7歳</dd></div>
+            <div><dt>性格</dt><dd>おだやか、マイペース</dd></div>
+            <div><dt>好き</dt><dd>窓辺のひなたぼっこ</dd></div>
+          </dl>
+          <p class="dog__comment">「入口でお出迎えします。なでるのは背中がうれしいです。」</p>
+        </div>
+      </li>
+
+      <li class="dog reveal">
+        <div class="ph ph--dog">
+          <img src="images/dog-komugi.png" alt="看板犬のこむぎ（トイプードル）">
+        </div>
+        <div class="dog__body">
+          <div class="dog__head">
+            <h3 class="dog__name">こむぎ<span>Komugi</span></h3>
+            <span class="dog__role">案内係</span>
+          </div>
+          <dl class="dog__meta">
+            <div><dt>犬種</dt><dd>トイプードル・3歳</dd></div>
+            <div><dt>性格</dt><dd>人なつっこい、元気</dd></div>
+            <div><dt>好き</dt><dd>ボール遊び、ほめられること</dd></div>
+          </dl>
+          <p class="dog__comment">「お席までご案内します。お膝の上もとくいです。」</p>
+        </div>
+      </li>
+
+      <li class="dog reveal">
+        <div class="ph ph--dog">
+          <img src="images/dog-daizu.png" alt="看板犬のだいず（ゴールデンレトリバー）">
+        </div>
+        <div class="dog__body">
+          <div class="dog__head">
+            <h3 class="dog__name">だいず<span>Daizu</span></h3>
+            <span class="dog__role">お昼寝係</span>
+          </div>
+          <dl class="dog__meta">
+            <div><dt>犬種</dt><dd>ゴールデンレトリバー・5歳</dd></div>
+            <div><dt>性格</dt><dd>やさしい、ちょっと甘えん坊</dd></div>
+            <div><dt>好き</dt><dd>ふかふかのクッション</dd></div>
+          </dl>
+          <p class="dog__comment">「ソファの横でよく寝ています。起こさずにそっと見守ってね。」</p>
+        </div>
+      </li>
+
+      <li class="dog reveal">
+        <div class="ph ph--dog">
+          <img src="images/dog-azuki.png" alt="看板犬のあずき（ミニチュアダックス）">
+        </div>
+        <div class="dog__body">
+          <div class="dog__head">
+            <h3 class="dog__name">あずき<span>Azuki</span></h3>
+            <span class="dog__role">見習い</span>
+          </div>
+          <dl class="dog__meta">
+            <div><dt>犬種</dt><dd>ミニチュアダックス・1歳</dd></div>
+            <div><dt>性格</dt><dd>好奇心旺盛、少し照れ屋</dd></div>
+            <div><dt>好き</dt><dd>さつまいもクッキー</dd></div>
+          </dl>
+          <p class="dog__comment">「まだ修業中です。はじめは遠くから、においをかがせてください。」</p>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="section menu" id="menu" data-screen-label="04 Menu & Guide">
+  <div class="container">
+    <header class="sec-head reveal">
+      <p class="sec-head__en">Menu &amp; Guide</p>
+      <h2 class="sec-head__ja">メニューとご利用案内</h2>
+    </header>
+
+    <div class="menu-grid">
+      <div class="menu-card reveal">
+        <div class="menu-card__head">
+          <h3>Drinks<span>ドリンク</span></h3>
+        </div>
+        <ul class="menu-items">
+          <li><span class="name">こもれびブレンドコーヒー</span><span class="lead"></span><span class="price">¥550</span></li>
+          <li><span class="name">カフェラテ</span><span class="lead"></span><span class="price">¥600</span></li>
+          <li><span class="name">ほうじ茶ラテ</span><span class="lead"></span><span class="price">¥620</span></li>
+          <li><span class="name">季節のハーブティー</span><span class="lead"></span><span class="price">¥580</span></li>
+          <li><span class="name">自家製レモネード</span><span class="lead"></span><span class="price">¥600</span></li>
+        </ul>
+      </div>
+
+      <div class="menu-card reveal">
+        <div class="menu-card__head">
+          <h3>Sweets<span>おやつ</span></h3>
+        </div>
+        <ul class="menu-items">
+          <li><span class="name">はちみつバタートースト</span><span class="lead"></span><span class="price">¥580</span></li>
+          <li><span class="name">ほうじ茶のシフォンケーキ</span><span class="lead"></span><span class="price">¥550</span></li>
+          <li><span class="name">焼き菓子プレート</span><span class="lead"></span><span class="price">¥650</span></li>
+          <li><span class="name">季節のパウンドケーキ</span><span class="lead"></span><span class="price">¥500</span></li>
+        </ul>
+      </div>
+
+      <div class="menu-card menu-card--dog reveal">
+        <div class="menu-card__head">
+          <h3>For Dogs<span>わんちゃん用</span></h3>
+        </div>
+        <ul class="menu-items">
+          <li><span class="name">ささみとかぼちゃのボーロ</span><span class="lead"></span><span class="price">¥400</span></li>
+          <li><span class="name">さつまいもクッキー</span><span class="lead"></span><span class="price">¥350</span></li>
+          <li><span class="name">ヤギミルク</span><span class="lead"></span><span class="price">¥300</span></li>
+        </ul>
+        <p class="menu-card__note">添加物を使わずに店内で手作りしています。看板犬へのおやつは、スタッフにひと声おかけください。</p>
+      </div>
+    </div>
+
+    <div class="guide" id="reserve">
+      <h3 class="sub-head reveal"><span class="sub-head__en">Guide</span>はじめてご来店の方へ</h3>
+
+      <div class="guide-grid">
+        <div class="price-box reveal">
+          <p class="box-label">料金のめやす</p>
+          <ul class="price-list">
+            <li>
+              <span class="price-list__name">入店料<small>看板犬とのふれあい（60分）</small></span>
+              <span class="price-list__val">¥800</span>
+            </li>
+            <li>
+              <span class="price-list__name">延長<small>30分ごと</small></span>
+              <span class="price-list__val">¥400</span>
+            </li>
+            <li>
+              <span class="price-list__name">同伴犬<small>1頭あたり</small></span>
+              <span class="price-list__val">¥300</span>
+            </li>
+          </ul>
+          <p class="price-box__note">ワンドリンク制です。小学生以下のお子さまは入店料が半額になります。</p>
+        </div>
+
+        <ol class="steps reveal">
+          <li>
+            <span class="steps__num">1</span>
+            <div><h4>ご予約（おすすめ）</h4><p>土日祝は混み合うため、お電話またはWebでのご予約をおすすめしています。平日はご予約なしでも大丈夫です。</p></div>
+          </li>
+          <li>
+            <span class="steps__num">2</span>
+            <div><h4>受付・手洗い</h4><p>入口で手を洗い、受付でお過ごし方をご案内します。同伴犬は足ふきをお願いします。</p></div>
+          </li>
+          <li>
+            <span class="steps__num">3</span>
+            <div><h4>ゆっくりお過ごしください</h4><p>看板犬は自由に過ごしています。寄ってきてくれたら、やさしくなでてあげてください。</p></div>
+          </li>
+        </ol>
+      </div>
+
+      <div class="rules reveal">
+        <p class="box-label">お約束ごと</p>
+        <ul class="rules-list">
+          <li><span class="rules-list__mark"></span>寝ている犬は起こさず、そっと見守ってください。</li>
+          <li><span class="rules-list__mark"></span>抱っこや、持ち込みのおやつはご遠慮ください。</li>
+          <li><span class="rules-list__mark"></span>大きな声や、フラッシュでの撮影はお控えください。</li>
+          <li><span class="rules-list__mark"></span>同伴犬は混合ワクチン・狂犬病予防接種の証明書をお持ちください。</li>
+          <li><span class="rules-list__mark"></span>ヒート中や体調のすぐれない子の同伴はお控えください。</li>
+          <li><span class="rules-list__mark"></span>店内では、同伴犬はリードを短めにお持ちください。</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section access" id="access" data-screen-label="05 Access">
+  <div class="container">
+    <header class="sec-head reveal">
+      <p class="sec-head__en">Access</p>
+      <h2 class="sec-head__ja">アクセス・営業案内</h2>
+    </header>
+
+    <div class="access-grid">
+      <div class="map reveal">
+        <img src="images/map.png" alt="さくら台駅北口からKomorebi Dog Caféまでのアクセスマップ">
+      </div>
+
+      <div class="info reveal">
+        <dl class="info-list">
+          <div>
+            <dt>営業時間</dt>
+            <dd>
+              <span class="mono">10:00 — 18:00</span>
+              <small>ラストオーダー 17:30</small>
+            </dd>
+          </div>
+          <div>
+            <dt>定休日</dt>
+            <dd>毎週水曜日・第3木曜日<small>看板犬の体調により臨時休業する場合があります</small></dd>
+          </div>
+          <div>
+            <dt>住所</dt>
+            <dd>〒000-0000<br>東京都こもれび区さくら台 1-2-3</dd>
+          </div>
+          <div>
+            <dt>アクセス</dt>
+            <dd>さくら台駅 北口から徒歩<span class="mono">6</span>分<small>公園沿いの並木道をまっすぐ進んだ先です</small></dd>
+          </div>
+          <div>
+            <dt>お席</dt>
+            <dd>テーブル<span class="mono">14</span>席・テラス<span class="mono">6</span>席<small>テラス席は同伴犬の大型犬もご利用いただけます</small></dd>
+          </div>
+          <div>
+            <dt>ご予約</dt>
+            <dd><a href="tel:0000000000" class="mono tel">00-0000-0000</a><small>受付 10:00 — 17:00</small></dd>
+          </div>
+        </dl>
+        <a href="reserve.html" class="btn btn--wide">Webで予約する</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <div class="footer__brand">
+      <a href="#top" class="logo logo--footer">
+        <span class="logo__text">
+          <span class="logo__en">Komorebi Dog Café</span>
+          <span class="logo__ja">こもれびドッグカフェ</span>
+        </span>
+      </a>
+      <p class="footer__tagline">木漏れ日の下で、ちょっとひと休み。</p>
+    </div>
+    <nav class="footer__nav" aria-label="フッターナビゲーション">
+      <a href="#concept">Concept</a>
+      <a href="#dogs">Dogs</a>
+      <a href="#menu">Menu &amp; Guide</a>
+      <a href="#access">Access</a>
+    </nav>
+  </div>
+  <div class="container footer__bottom">
+    <small>&copy; 2026 Komorebi Dog Café</small>
+    <a href="#top" class="to-top">Page Top ↑</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

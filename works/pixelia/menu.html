@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>MENU｜RETRO LOUNGE PIXELIA</title>
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/pages.css">
+</head>
+<body data-page="menu">
+<div class="px-loader" id="pxLoader" aria-hidden="true">
+  <div class="px-loader__inner">
+    <p class="px-loader__title">PIXELIA</p>
+    <div class="px-loader__dots" role="presentation">
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <p class="px-loader__status" id="pxLoaderStatus">LOADING 0%</p>
+  </div>
+</div>
+
+<div data-site-header></div>
+
+<main>
+  <header class="page-head" data-screen-label="Menu Head">
+    <div class="wrap">
+      <p class="crumbs"><a href="index.html">TOP</a><span>▶</span>MENU</p>
+      <h1 class="page-head__en">MENU</h1>
+      <p class="page-head__jp">ドリンク・フード・スイーツ</p>
+      <p class="page-head__lead">ゲームの合間にも楽しみやすい、片手でつまめるフードや軽いスイーツを中心にご用意しています。ご入店時にお一人様1ドリンクのご注文をお願いしています。</p>
+    </div>
+  </header>
+
+  <section class="section" style="padding-top:0" data-screen-label="Menu List">
+    <div class="wrap">
+      <div class="tabs" role="tablist" aria-label="メニューカテゴリー">
+        <button class="tab" role="tab" aria-selected="true" data-filter="all">ALL<span class="cnt"></span></button>
+        <button class="tab" role="tab" aria-selected="false" data-filter="drink">DRINK<span class="cnt"></span></button>
+        <button class="tab" role="tab" aria-selected="false" data-filter="food">FOOD<span class="cnt"></span></button>
+        <button class="tab" role="tab" aria-selected="false" data-filter="sweets">SWEETS<span class="cnt"></span></button>
+      </div>
+      <p class="tab-hint">← → キーでもカテゴリーを切り替えられます</p>
+
+      <div class="menu-groups" id="menu-groups" aria-live="polite"></div>
+
+      <div class="win win--plain menu-note">
+        <span class="win__title">NOTE</span>
+        <ul class="notes" style="margin:0">
+          <li>価格はすべて税込です。</li>
+          <li>アレルギーをお持ちの方は、ご注文時にスタッフへお申し付けください。</li>
+          <li>仕入れ状況により、内容や価格が変わる場合があります。</li>
+          <li>アルコール類は20歳以上の方のみご注文いただけます。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta" style="padding-top:0" data-screen-label="Menu CTA">
+    <div class="wrap">
+      <div class="win win--mint reveal">
+        <span class="win__title">NEXT</span>
+        <div>
+          <p class="cta__en">CHECK THE SYSTEM</p>
+          <p>プラン料金とご利用の流れは、料金システムのページでご確認いただけます。</p>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn--primary" href="contact.html">予約・お問い合わせ <span class="arrow">→</span></a>
+          <a class="btn" href="system.html">料金を見る <span class="arrow">→</span></a>
+        </div>
+      </div>
+      <nav class="nextnav reveal" style="margin-top:48px" aria-label="他のページ">
+        <a href="concept.html"><b>CONCEPT</b><span>お店について</span></a>
+        <a href="menu.html" aria-current="page"><b>MENU</b><span>メニュー</span></a>
+        <a href="system.html"><b>SYSTEM</b><span>料金・ご利用の流れ</span></a>
+        <a href="access.html"><b>ACCESS</b><span>店舗情報・アクセス</span></a>
+        <a href="index.html"><b>TOP</b><span>トップへ戻る</span></a>
+      </nav>
+    </div>
+  </section>
+</main>
+
+<div data-site-footer></div>
+<script src="assets/site.js"></script>
+<script>
+(function(){
+  const MENU = {
+    drink: {
+      jp: 'ドリンク', note: 'ノンアルコールも多数ご用意しています',
+      items: [
+        ['ピクセルソーダ', 650, 'ミントとライムの、すっきりとした看板ソーダ。', 'HOUSE'],
+        ['ベリーポーションソーダ', 650, '数種のベリーを合わせた、甘酸っぱいソーダ。'],
+        ['ハンドドリップコーヒー', 550, '深煎りの豆を一杯ずつ丁寧に淹れています。'],
+        ['カフェラテ（HOT / ICE）', 600, 'まろやかなミルクと合わせた定番の一杯。'],
+        ['自家製ジンジャーエール', 600, '生姜をじっくり煮出した、ピリッと辛口。'],
+        ['クラフトビール', 800, '季節ごとに入れ替わる国産クラフトビール。', 'ALC'],
+        ['ハイボール', 600, 'ゲーム中にも飲みやすい、軽めの一杯。', 'ALC'],
+        ['ノンアルコールカクテル', 700, 'その日のフルーツで作る、色鮮やかなモクテル。'],
+        ['ソフトドリンク各種', 450, 'オレンジ、ウーロン茶、コーラなど。']
+      ]
+    },
+    food: {
+      jp: 'フード', note: '片手で食べやすいメニューが中心です',
+      items: [
+        ['8bitホットサンド', 850, 'ハムとチーズの定番。片手で食べやすいサイズです。', 'HOUSE'],
+        ['キーマカレー', 1000, 'スパイスを効かせた、ほどよい辛さのカレー。'],
+        ['ナポリタン', 950, '喫茶店風の、少し甘めのケチャップ味。'],
+        ['フライドポテト', 550, '皮付きでほくほく。シェアにもおすすめです。'],
+        ['ミックスナッツ', 500, 'ゲーム中でも手が汚れにくい軽いおつまみ。'],
+        ['チーズ盛り合わせ', 900, 'お酒に合わせやすい3種のチーズ。']
+      ]
+    },
+    sweets: {
+      jp: 'スイーツ', note: 'ドリンクと合わせてどうぞ',
+      items: [
+        ['クラシックプリン', 600, '固めの食感と、ほろ苦いカラメル。', 'HOUSE'],
+        ['ドットクッキー盛り合わせ', 550, 'ドット柄に焼き上げた、素朴な味わいのクッキー。'],
+        ['ガトーショコラ', 650, '濃厚なチョコレートを使った、しっとり食感。'],
+        ['バニラアイス', 450, 'ドリンクに添えても楽しめるシンプルなアイス。'],
+        ['季節のパフェ', 900, '旬のフルーツを使った小ぶりのパフェ。', 'SEASON']
+      ]
+    }
+  };
+
+  const root = document.getElementById('menu-groups');
+  const yen = n => n.toLocaleString('ja-JP');
+  root.innerHTML = Object.entries(MENU).map(([key, g]) => `
+    <section class="mgroup" data-cat="${key}" aria-labelledby="g-${key}">
+      <div class="mgroup__head">
+        <h2 id="g-${key}">${key.toUpperCase()}</h2>
+        <p>${g.jp} ／ ${g.note}</p>
+        <span class="cnt">${String(g.items.length).padStart(2,'0')} ITEMS</span>
+      </div>
+      <div class="mgrid">
+        ${g.items.map(([n,p,d,t]) => `
+          <div class="mitem">
+            <span class="mitem__name">${n}${t ? `<span class="tag">${t}</span>` : ''}</span>
+            <span class="mitem__price">${yen(p)}</span>
+            <p class="mitem__desc">${d}</p>
+          </div>`).join('')}
+      </div>
+    </section>`).join('');
+
+  const tabs = [...document.querySelectorAll('.tab')];
+  const groups = [...root.querySelectorAll('.mgroup')];
+  const total = groups.reduce((s,g)=>s+g.querySelectorAll('.mitem').length,0);
+  tabs.forEach(t => {
+    const f = t.dataset.filter;
+    t.querySelector('.cnt').textContent = f === 'all' ? total : MENU[f].items.length;
+  });
+
+  function select(filter, focus){
+    tabs.forEach(t => {
+      const on = t.dataset.filter === filter;
+      t.setAttribute('aria-selected', on);
+      t.tabIndex = on ? 0 : -1;
+      if (on && focus) t.focus();
+    });
+    groups.forEach(g => {
+      g.hidden = !(filter === 'all' || g.dataset.cat === filter);
+      if (!g.hidden) g.querySelectorAll('.mitem').forEach((m,i) => {
+        m.style.animation = 'none'; m.offsetHeight; m.style.animation = ''; m.style.animationDelay = (i*30)+'ms';
+      });
+    });
+    history.replaceState(null,'', filter === 'all' ? location.pathname : '#' + filter);
+  }
+  tabs.forEach((t,i) => {
+    t.addEventListener('click', () => select(t.dataset.filter));
+    t.addEventListener('keydown', e => {
+      if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+      const n = tabs[(i + (e.key === 'ArrowRight' ? 1 : -1) + tabs.length) % tabs.length];
+      select(n.dataset.filter, true);
+    });
+  });
+  const initial = location.hash.slice(1);
+  select(MENU[initial] ? initial : 'all');
+})();
+</script>
+</body>
+</html>

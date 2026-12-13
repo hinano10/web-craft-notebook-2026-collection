@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>ご予約｜Komorebi Dog Café（こもれびドッグカフェ）</title>
+<meta name="description" content="Komorebi Dog Café（こもれびドッグカフェ）のご予約ページです。ご来店日時や人数・同伴犬の有無をお選びいただけます。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700&family=Jost:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header" id="top">
+  <div class="header__inner">
+    <a href="index.html#top" class="logo" aria-label="Komorebi Dog Café トップへ">
+      <span class="logo__mark" aria-hidden="true"></span>
+      <span class="logo__text">
+        <span class="logo__en">Komorebi Dog Café</span>
+        <span class="logo__ja">こもれびドッグカフェ</span>
+      </span>
+    </a>
+    <nav class="nav" id="nav" aria-label="メインナビゲーション">
+      <ul>
+        <li><a href="index.html#concept"><span class="en">Concept</span><span class="ja">コンセプト</span></a></li>
+        <li><a href="index.html#dogs"><span class="en">Dogs</span><span class="ja">看板犬</span></a></li>
+        <li><a href="index.html#menu"><span class="en">Menu &amp; Guide</span><span class="ja">メニュー・ご利用案内</span></a></li>
+        <li><a href="index.html#access"><span class="en">Access</span><span class="ja">アクセス</span></a></li>
+      </ul>
+      <a href="reserve.html" class="btn btn--small nav__cta">ご予約</a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="メニューを開く" aria-expanded="false" aria-controls="nav">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main class="reserve-page">
+  <div class="container">
+    <header class="sec-head reserve-head">
+      <p class="sec-head__en">Reservation</p>
+      <h1 class="sec-head__ja">ご来店のご予約</h1>
+      <p class="sec-head__lead">
+        土日祝は混み合うため、事前のご予約がおすすめです。<br class="pc">
+        平日はご予約なしでもお気軽にお立ち寄りいただけます。
+      </p>
+    </header>
+
+    <div class="reserve-layout">
+      <div class="reserve-card">
+        <form class="rform" id="reserveForm" novalidate>
+          <div class="rfield-row">
+            <div class="rfield" id="fieldDate">
+              <label class="rlabel" for="rDate">ご希望日 <span class="rreq">必須</span></label>
+              <input class="rinput" type="date" id="rDate" name="date">
+              <p class="rerr">ご希望日を選択してください。</p>
+            </div>
+
+            <div class="rfield" id="fieldTime">
+              <label class="rlabel" for="rTime">ご希望時間 <span class="rreq">必須</span></label>
+              <select class="rselect" id="rTime" name="time">
+                <option value="">選択してください</option>
+                <option value="10:00">10:00 — 11:00</option>
+                <option value="11:30">11:30 — 12:30</option>
+                <option value="13:00">13:00 — 14:00</option>
+                <option value="14:30">14:30 — 15:30</option>
+                <option value="16:00">16:00 — 17:00</option>
+              </select>
+              <p class="rerr">ご希望時間を選択してください。</p>
+            </div>
+          </div>
+
+          <div class="rfield-row">
+            <div class="rfield" id="fieldGuests">
+              <label class="rlabel" for="rGuests">ご来店人数 <span class="rreq">必須</span></label>
+              <select class="rselect" id="rGuests" name="guests">
+                <option value="">選択してください</option>
+                <option value="1名">1名</option>
+                <option value="2名">2名</option>
+                <option value="3名">3名</option>
+                <option value="4名">4名</option>
+              </select>
+              <p class="rerr">ご来店人数を選択してください。</p>
+            </div>
+
+            <div class="rfield">
+              <label class="rlabel" for="rDog">同伴犬 <span class="ropt">任意</span></label>
+              <select class="rselect" id="rDog" name="dog">
+                <option value="なし">同伴犬なし</option>
+                <option value="小型犬 1頭">同伴犬あり（小型犬 1頭）</option>
+                <option value="小型犬 2頭">同伴犬あり（小型犬 2頭）</option>
+                <option value="大型犬（テラス席希望）">同伴犬あり（大型犬・テラス席希望）</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="rfield-row">
+            <div class="rfield" id="fieldName">
+              <label class="rlabel" for="rName">お名前 <span class="rreq">必須</span></label>
+              <input class="rinput" type="text" id="rName" name="name" placeholder="例：山田 花子">
+              <p class="rerr">お名前を入力してください。</p>
+            </div>
+
+            <div class="rfield" id="fieldTel">
+              <label class="rlabel" for="rTel">電話番号 <span class="rreq">必須</span></label>
+              <input class="rinput" type="tel" id="rTel" name="tel" placeholder="例：090-0000-0000">
+              <p class="rerr">電話番号を入力してください。</p>
+            </div>
+          </div>
+
+          <div class="rfield">
+            <label class="rlabel" for="rNote">ご要望・メモ <span class="ropt">任意</span></label>
+            <textarea class="rtextarea" id="rNote" name="note" placeholder="アレルギーや座席のご希望、同伴犬の犬種などがあればお書きください。"></textarea>
+          </div>
+
+          <div class="rsubmit-wrap">
+            <button type="submit" class="btn btn--wide">予約内容を送信する</button>
+            <p class="rnote-demo">※ポートフォリオ用のデモページのため、実際の予約確定やメール送信は行われません。</p>
+          </div>
+        </form>
+
+        <div class="rdone" id="reserveDone" hidden>
+          <p class="rdone__en">Reserved</p>
+          <h3>ご予約を受け付けました</h3>
+          <p>
+            ご来店をお待ちしております。<br>
+            木漏れ日のように穏やかなひとときをお過ごしください。
+          </p>
+          <p class="rnote-demo">※ポートフォリオ用のデモページのため、実際の予約確定やメール送信は行われません。</p>
+          <a href="index.html" class="btn">トップページへ戻る</a>
+        </div>
+      </div>
+
+      <aside class="reserve-side">
+        <div class="reserve-info-box">
+          <span class="box-label">営業・料金メモ</span>
+          <dl class="rside-list">
+            <div>
+              <dt>営業時間</dt>
+              <dd><span class="mono">10:00 — 18:00</span><small>定休日：毎週水曜・第3木曜</small></dd>
+            </div>
+            <div>
+              <dt>入店料（60分）</dt>
+              <dd><span class="mono">¥800</span><small>ワンドリンク制／延長30分 ¥400</small></dd>
+            </div>
+            <div>
+              <dt>同伴犬</dt>
+              <dd><span class="mono">+¥300</span><small>1頭あたり（証明書・リード必須）</small></dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="reserve-info-box reserve-info-box--soft">
+          <span class="box-label">お願い</span>
+          <ul class="rside-rules">
+            <li>看板犬の体調や休憩時間により、ふれあいの様子が変わる場合があります。</li>
+            <li>同伴犬をお連れの場合は、混合ワクチン・狂犬病予防接種の証明書をお持ちください。</li>
+            <li>お時間から15分以上遅れる場合はご連絡をお願いいたします。</li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <div class="footer__brand">
+      <a href="index.html#top" class="logo logo--footer">
+        <span class="logo__mark" aria-hidden="true"></span>
+        <span class="logo__text">
+          <span class="logo__en">Komorebi Dog Café</span>
+          <span class="logo__ja">こもれびドッグカフェ</span>
+        </span>
+      </a>
+      <p class="footer__tagline">木漏れ日の下で、ちょっとひと休み。</p>
+    </div>
+    <nav class="footer__nav" aria-label="フッターナビゲーション">
+      <a href="index.html#concept">Concept</a>
+      <a href="index.html#dogs">Dogs</a>
+      <a href="index.html#menu">Menu &amp; Guide</a>
+      <a href="index.html#access">Access</a>
+    </nav>
+  </div>
+  <div class="container footer__bottom">
+    <small>&copy; 2026 Komorebi Dog Café</small>
+    <a href="#top" class="to-top">Page Top ↑</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script>
+(function () {
+  var form = document.getElementById('reserveForm');
+  var done = document.getElementById('reserveDone');
+  if (!form || !done) return;
+
+  var dateInput = document.getElementById('rDate');
+  if (dateInput) {
+    var today = new Date();
+    var yyyy = today.getFullYear();
+    var mm = String(today.getMonth() + 1).padStart(2, '0');
+    var dd = String(today.getDate()).padStart(2, '0');
+    dateInput.min = yyyy + '-' + mm + '-' + dd;
+  }
+
+  function setError(fieldId, hasError) {
+    var el = document.getElementById(fieldId);
+    if (el) el.classList.toggle('is-err', hasError);
+  }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var dateBad = !document.getElementById('rDate').value;
+    var timeBad = !document.getElementById('rTime').value;
+    var guestsBad = !document.getElementById('rGuests').value;
+    var nameBad = !document.getElementById('rName').value.trim();
+    var telBad = !document.getElementById('rTel').value.trim();
+
+    setError('fieldDate', dateBad);
+    setError('fieldTime', timeBad);
+    setError('fieldGuests', guestsBad);
+    setError('fieldName', nameBad);
+    setError('fieldTel', telBad);
+
+    if (dateBad || timeBad || guestsBad || nameBad || telBad) return;
+
+    form.classList.add('is-hidden');
+    done.hidden = false;
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
