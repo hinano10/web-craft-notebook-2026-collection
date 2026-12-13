@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>ご予約｜月影茶楼 GETSUEI SAROU</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=Noto+Sans+JP:wght@400;500&family=Shippori+Mincho:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/pages.css">
+</head>
+<body data-page="reserve">
+
+<main>
+  <section class="ph-head" data-screen-label="01 Page Header">
+    <div class="ph-head__bg ph"><img src="images/head-reserve.png" alt=""></div>
+    <div class="wrap">
+      <h1 class="ph-head__en fi">RESERVE</h1>
+      <p class="ph-head__ja fi fi-d1">ご予約</p>
+      <nav class="bc fi fi-d2" aria-label="パンくず"><a href="index.html">TOP</a><span>RESERVE</span></nav>
+    </div>
+    <p class="ph-head__vt">お待ちしております</p>
+  </section>
+
+  <section class="sec" data-screen-label="02 Reservation Form">
+    <div class="wrap rsv">
+      <div class="rsv-main">
+        <ol class="rsv-steps">
+          <li class="rsv-step is-active"><i>1</i><span>ご予約内容の入力</span></li>
+          <li class="rsv-step"><i>2</i><span>入力内容の確認</span></li>
+          <li class="rsv-step"><i>3</i><span>送信完了</span></li>
+        </ol>
+
+        <form id="rsvForm" novalidate>
+          <p class="rsv-sum" id="rsvSummary" role="alert" hidden></p>
+
+          <fieldset class="fset">
+            <legend class="fset__lg"><span class="en">01</span>ご予約内容</legend>
+            <div class="field">
+              <label class="field__lb" for="f-date">ご来店希望日<span class="req">必須</span></label>
+              <div class="field__ct">
+                <input class="inp" type="date" id="f-date" name="date">
+                <p class="field__hint">翌日以降のご予約を承ります。水曜日・第2火曜日は定休日です。</p>
+                <p class="field__err"></p>
+              </div>
+            </div>
+            <div class="field">
+              <label class="field__lb" for="f-time">時間帯<span class="req">必須</span></label>
+              <div class="field__ct">
+                <div class="sel">
+                  <select class="inp" id="f-time" name="time">
+                    <option value="">選択してください</option>
+                    <optgroup label="Lunch">
+                      <option>11:30</option><option>12:00</option><option>12:30</option><option>13:00</option><option>13:30</option>
+                    </optgroup>
+                    <optgroup label="Tea">
+                      <option>15:00</option><option>15:30</option><option>16:00</option>
+                    </optgroup>
+                    <optgroup label="Dinner">
+                      <option>17:30</option><option>18:00</option><option>18:30</option><option>19:00</option><option>19:30</option><option>20:00</option>
+                    </optgroup>
+                  </select>
+                </div>
+                <p class="field__err"></p>
+              </div>
+            </div>
+            <div class="field">
+              <label class="field__lb" for="f-people">人数<span class="req">必須</span></label>
+              <div class="field__ct">
+                <div class="sel">
+                  <select class="inp" id="f-people" name="people">
+                    <option value="">選択してください</option>
+                    <option>1名</option><option>2名</option><option>3名</option><option>4名</option><option>5名</option><option>6名</option><option>7名</option><option>8名</option>
+                  </select>
+                </div>
+                <p class="field__hint">9名様以上・貸切のご相談はお電話にて承ります。</p>
+                <p class="field__err"></p>
+              </div>
+            </div>
+            <div class="field">
+              <p class="field__lb">ご希望のコース<span class="req">必須</span></p>
+              <div class="field__ct">
+                <div class="chips chips--plan" role="radiogroup">
+                  <label><input type="radio" name="plan" value="季節の彩りコース（¥6,800）"><span>季節の彩りコース<small>¥6,800 / 全7品</small></span></label>
+                  <label><input type="radio" name="plan" value="月影特選コース（¥9,500）"><span>月影特選コース<small>¥9,500 / 全8品</small></span></label>
+                  <label><input type="radio" name="plan" value="昼の点心飲茶御膳（¥2,800）"><span>昼の点心飲茶御膳<small>¥2,800 / ランチ</small></span></label>
+                  <label><input type="radio" name="plan" value="月影ランチセット（¥2,200）"><span>月影ランチセット<small>¥2,200 / ランチ</small></span></label>
+                  <label><input type="radio" name="plan" value="お席のみ（当日ご注文）"><span>お席のみ<small>当日アラカルト・ティー</small></span></label>
+                  <label><input type="radio" name="plan" value="未定・当日相談"><span>未定・当日相談<small>Undecided</small></span></label>
+                </div>
+                <p class="field__err"></p>
+              </div>
+            </div>
+            <div class="field">
+              <p class="field__lb">お席のご希望<span class="opt">任意</span></p>
+              <div class="field__ct">
+                <div class="chips">
+                  <label><input type="radio" name="seat" value="指定なし" checked><span>指定なし</span></label>
+                  <label><input type="radio" name="seat" value="カウンター席"><span>カウンター</span></label>
+                  <label><input type="radio" name="seat" value="テーブル席"><span>テーブル</span></label>
+                  <label><input type="radio" name="seat" value="半個室"><span>半個室</span></label>
+                </div>
+                <p class="field__hint">ご希望に添えない場合もございます。半個室はディナーのみ室料 ¥2,200。</p>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="fset">
+            <legend class="fset__lg"><span class="en">02</span>お客様情報</legend>
+            <div class="field">
+              <label class="field__lb" for="f-name">お名前<span class="req">必須</span></label>
+              <div class="field__ct"><input class="inp" type="text" id="f-name" name="name" placeholder="例）月影 花子" autocomplete="name"><p class="field__err"></p></div>
+            </div>
+            <div class="field">
+              <label class="field__lb" for="f-kana">フリガナ<span class="req">必須</span></label>
+              <div class="field__ct"><input class="inp" type="text" id="f-kana" name="kana" placeholder="例）ツキカゲ ハナコ"><p class="field__err"></p></div>
+            </div>
+            <div class="field">
+              <label class="field__lb" for="f-tel">電話番号<span class="req">必須</span></label>
+              <div class="field__ct"><input class="inp" type="tel" id="f-tel" name="tel" placeholder="例）090-0000-0000" autocomplete="tel" inputmode="tel"><p class="field__err"></p></div>
+            </div>
+            <div class="field">
+              <label class="field__lb" for="f-email">メールアドレス<span class="req">必須</span></label>
+              <div class="field__ct"><input class="inp" type="email" id="f-email" name="email" placeholder="例）hanako@example.com" autocomplete="email"><p class="field__hint">ご予約確認メールをお送りいたします。</p><p class="field__err"></p></div>
+            </div>
+            <div class="field">
+              <label class="field__lb" for="f-note">アレルギー・ご要望<span class="opt">任意</span></label>
+              <div class="field__ct"><textarea class="inp" id="f-note" name="note" placeholder="例）甲殻類アレルギーの者が1名おります。誕生日のため、デザートにメッセージをお願いしたいです。"></textarea></div>
+            </div>
+            <div class="field">
+              <p class="field__lb">ご確認<span class="req">必須</span></p>
+              <div class="field__ct">
+                <label class="agree"><input type="checkbox" name="agree">キャンセルポリシーに同意します</label>
+                <p class="field__err"></p>
+              </div>
+            </div>
+          </fieldset>
+
+          <div class="rsv-submit">
+            <button class="btn btn--red" type="submit">入力内容を確認する<span class="btn__arrow"></span></button>
+            <p>※ 本フォームはデモです。実際の予約は行われません。</p>
+          </div>
+        </form>
+
+        <div class="conf" id="rsvConfirm" hidden>
+          <p class="conf__lead">以下の内容でご予約を承ります。よろしければ「予約を確定する」を押してください。</p>
+          <dl></dl>
+          <div class="conf__btns">
+            <button class="btn btn--ink" type="button" id="rsvBack">修正する</button>
+            <button class="btn btn--red" type="button" id="rsvSend">予約を確定する<span class="btn__arrow"></span></button>
+          </div>
+        </div>
+
+        <div class="rsv-done" id="rsvDone" hidden>
+          <div class="rsv-done__orn"></div>
+          <p class="sh__en" style="justify-content:center;margin-bottom:18px">Thank you</p>
+          <h3>ご予約を承りました</h3>
+          <p>ご入力いただいたメールアドレスへ、確認メールをお送りいたしました。<br>当日、皆さまのお越しを心よりお待ちしております。</p>
+          <span class="rsv-done__no"></span>
+          <p style="font-size:13px">ご予約番号はお問い合わせの際に必要となります。</p>
+          <div class="conf__btns"><a class="btn btn--ink" href="index.html">トップへ戻る<span class="btn__arrow"></span></a></div>
+          <p class="rsv-done__demo">※ デモ動作のため、実際の予約・メール送信は行われていません。</p>
+        </div>
+      </div>
+
+      <aside class="rsv-side">
+        <div class="sbox">
+          <p class="sbox__h">BY PHONE</p>
+          <p class="sbox__t">お電話でのご予約</p>
+          <a class="sbox__tel" href="tel:0300000000">03-0000-0000<small>受付 10:30–21:30（定休日を除く）</small></a>
+          <p>当日のご予約、9名様以上、貸切のご相談はお電話にて承ります。</p>
+        </div>
+        <div class="sbox sbox--light">
+          <p class="sbox__h">CANCELLATION POLICY</p>
+          <p class="sbox__t">キャンセルポリシー</p>
+          <ul class="pol">
+            <li><span>前日のキャンセル</span><b>50%</b></li>
+            <li><span>当日のキャンセル</span><b>100%</b></li>
+            <li><span>ご連絡のない不来店</span><b>100%</b></li>
+          </ul>
+          <p>コース料金に対するキャンセル料を申し受けます。人数の変更は前日18時までにご連絡ください。お席のみのご予約は、20分を過ぎてご連絡がない場合キャンセルとさせていただきます。</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<script src="assets/script.js"></script>
+</body>
+</html>
